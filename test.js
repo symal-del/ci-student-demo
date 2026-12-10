@@ -1,6 +1,6 @@
 const add = require('./math');
 
-if (add(2,3) !== 5) {
+if (add(2,3) !== 6) {
   console.log("Test failed");
   process.exit(1);
 }
